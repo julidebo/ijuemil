@@ -33,7 +33,7 @@ https://cdn-zapster-ros.trapemn.tv:1936/zapster-hls/InformacionPeriodistica.stre
 #EXTINF:-1 tvg-id="TN.ar" tvg-logo="https://cdn.bo.flow.com.ar/images/content/60/40/tsozQzIAVMhh2R8LYB3Zdg?tags=CH_LOGO" group-title="NACIONALES Y NOTICIAS", TN
 https://joy.nx-pc.edge-apps.net/hls/719b8-4446k-bgh4e-5pp8f.m3u8
 
-#EXTINF:0 tvg-id="CRONICA TV.ar" tvg-name="CRONICA TV" CUID="9" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684343495/lfiirtos0kntrahjmmro.png" group-title="Argentina TV",CRONICA TV
+#EXTINF:0 tvg-id="CronicaTV.ar" tvg-name="CRONICA TV" CUID="9" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684343495/lfiirtos0kntrahjmmro.png" group-title="Argentina TV",CRONICA TV
 https://joy.nx-pc.edge-apps.net/hls/50l1p-9en4e-g05p7-n6588.m3u8
 
 #EXTINF:-1 tvg-id="CNN Español.uy" tvg-logo="https://cdn.bo.flow.com.ar/images/content/60/40/VjWfxMDnAj0_OaHyfifOtw?tags=CH_LOGO" group-title="NACIONALES Y NOTICIAS", CNN EN ESPAÑOL
@@ -110,7 +110,7 @@ https://cdn-zapster-ros.trapemn.tv:1936/zapster/El3HD.stream/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
 https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
 
-#EXTINF:0 tvg-id="NET TV.ar" tvg-name="NET TV" CUID="18" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684345761/lrd1rhajbdywgjzhslkb.png" group-title="Argentina TV",NET TV
+#EXTINF:0 tvg-id="Net TV.ar" tvg-name="NET TV" CUID="18" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684345761/lrd1rhajbdywgjzhslkb.png" group-title="Argentina TV",NET TV
 https://joy.nx-pc.edge-apps.net/hls/lb0ol-ailc9-5k80-j4fj6.m3u8
 
 #EXTINF:-1 tvg-id="CiudadMagazine.ar" tvg-logo="https://cdn.bo.flow.com.ar/images/content/60/40/HlbaG_QxXJ8kn5N3d-fH3A?tags=CH_LOGO" group-title="NACIONALES Y NOTICIAS", CIUDAD MAGAZINE
@@ -159,7 +159,7 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hoo4ddqavw/
 http://179.0.104.255:8010/play/a04z/index.m3u8
 
 
-#EXTINF:0 tvg-id="DEPORTV.ar" tvg-name="DEPORTV" CUID="31" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1749237097/ktodxvqmqpbo1lhl452v.png" group-title="Argentina TV",DEPORTV
+#EXTINF:0 tvg-id="DeporTV.ar" tvg-name="DEPORTV" CUID="31" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1749237097/ktodxvqmqpbo1lhl452v.png" group-title="Argentina TV",DEPORTV
 https://joy.nx-pc.edge-apps.net/hls/e1okh-afcc2-ejm6-h8gdj.m3u8
 
 #EXTINF:-1 tvg-id="TyCSports.ar" tvg-logo="https://cdn.bo.flow.com.ar/images/content/60/40/vub_hfkh4B1JFwp7LQ-GrA?tags=CH_LOGO" group-title="DEPORTES", TyC SPORTS
@@ -207,13 +207,13 @@ https://joy.nx-pc.edge-apps.net/hls/56cl9-6dffj-hb9op-hik52.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/95.0.4606.129 Safari/537.36 HxxTV/2.5 (DSG;LG/ESTCV)
 https://cdn-zapster-ros.trapemn.tv:1936/CD-LATAM/FoxSports1/playlist.m3u8
 
-#EXTINF:0 tvg-id="FOX SPORTS 2.ar" tvg-name="FOX SPORTS 2" CUID="23" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344086/ga6vdlikxfa3c8puixeq.png" group-title="Argentina TV",FOX SPORTS 2
+#EXTINF:0 tvg-id="foxsports 2.ar" tvg-name="FOX SPORTS 2" CUID="23" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344086/ga6vdlikxfa3c8puixeq.png" group-title="Argentina TV",FOX SPORTS 2
 https://joy.nx-pc.edge-apps.net/hls/km6lk-2io4c-7f9jm-peep.m3u8
 
-#EXTINF:0 tvg-id="FOX SPORTS 3.ar" tvg-name="FOX SPORTS 3" CUID="24" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344107/fdnnmnk6gnmfoggvvh8t.png" group-title="Argentina TV",FOX SPORTS 3
+#EXTINF:0 tvg-id="foxsports 3.ar" tvg-name="FOX SPORTS 3" CUID="24" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344107/fdnnmnk6gnmfoggvvh8t.png" group-title="Argentina TV",FOX SPORTS 3
 https://joy.nx-pc.edge-apps.net/hls/nhpm-b5ank-dc0f8-23dl8.m3u8
 
-#EXTINF:0 tvg-id="TNT SPORTS PREMIUM.ar" tvg-name="TNT SPORTS PREMIUM" CUID="32" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFGKqUAU9_m8xAypVgs44ZuoQCaMoaXAMvLHC0YRY_bD6LLYCTFXLw18eYTN1zV2TkR1P3E4mIPlyYus7nOEkk0ws29Gc2uyQj-X_0-qvWsxa5NAGE7lnCsJMThrgOoBdE930AxpzpXQyHfkr2M3oBvFUvKXvTt-Yo-5uBmbHUTzwKntbgwJhcTrF0nEs/s200/472970723_600071056130905_7686830705336578560_n.png" group-title="Argentina TV",TNT SPORTS PREMIUM
+#EXTINF:0 tvg-id="TNT Sports Premium.ar" tvg-name="TNT SPORTS PREMIUM" CUID="32" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFGKqUAU9_m8xAypVgs44ZuoQCaMoaXAMvLHC0YRY_bD6LLYCTFXLw18eYTN1zV2TkR1P3E4mIPlyYus7nOEkk0ws29Gc2uyQj-X_0-qvWsxa5NAGE7lnCsJMThrgOoBdE930AxpzpXQyHfkr2M3oBvFUvKXvTt-Yo-5uBmbHUTzwKntbgwJhcTrF0nEs/s200/472970723_600071056130905_7686830705336578560_n.png" group-title="Argentina TV",TNT SPORTS PREMIUM
 https://joy.nx-pc.edge-apps.net/hls/hg35c-k15n6-nn351-lje0m.m3u8
 
 #EXTINF:-1 tvg-id="ElGarage.ar" tvg-logo="https://cdn.bo.flow.com.ar/images/content/60/40/VMtd4DTffIxtznKvY0LNyg?tags=CH_LOGO" group-title="DEPORTES", EL GARAGE
@@ -257,16 +257,16 @@ https://joy.nx-pc.edge-apps.net/hls/k4jn-k8e9h-i267a-acckf.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/95.0.4606.129 Safari/537.36 HxxTV/2.5 (DSG;LG/ESTCV)
 https://cdn-zapster-ros.trapemn.tv:1936/internacional/ucl.stream/playlist.m3u8
 
-#EXTINF:0 tvg-id="LAS ESTRELLAS.ar" tvg-name="LAS ESTRELLAS" CUID="63" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684343712/x8gr1lfymel9mphjsilz.png" group-title="Argentina TV",LAS ESTRELLAS
+#EXTINF:0 tvg-id="Las Estrellas HD.uy" tvg-name="LAS ESTRELLAS" CUID="63" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684343712/x8gr1lfymel9mphjsilz.png" group-title="Argentina TV",LAS ESTRELLAS
 https://joy.nx-pc.edge-apps.net/hls/7o81a-4egdo-2noga-l5o6k.m3u8
 
-#EXTINF:0 tvg-id="TNT NOVELAS.ar" tvg-name="TNT NOVELAS" CUID="55" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1689266233/wyegs5ojarqf4qonqjp0.png" group-title="Argentina TV",TNT NOVELAS
+#EXTINF:0 tvg-id="TNT Novelas.ar" tvg-name="TNT NOVELAS" CUID="55" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1689266233/wyegs5ojarqf4qonqjp0.png" group-title="Argentina TV",TNT NOVELAS
 http://181.224.255.210:8001/play/a0lv/index.m3u8?hls
 
 #EXTINF:0 tvg-id="RCN NOVELAS.ar" tvg-name="RCN NOVELAS" CUID="64" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684348415/qg7endigoqpzeq4mgbvu.png" group-title="Argentina TV",RCN NOVELAS
 https://joy.nx-pc.edge-apps.net/hls/d89mh-phk3-5cmmm-343i3.m3u8
 
-#EXTINF:0 tvg-id="PASIONES.ar" tvg-name="PASIONES" CUID="65" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684346766/k7fwhb1tfjjmzjwj0ydu.png" group-title="Argentina TV",PASIONES
+#EXTINF:0 tvg-id="Pasiones.uy" tvg-name="PASIONES" CUID="65" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684346766/k7fwhb1tfjjmzjwj0ydu.png" group-title="Argentina TV",PASIONES
 https://joy.nx-pc.edge-apps.net/hls/52eb-m1lik-hb373-d4bn1.m3u8
 
 #EXTINF:0 tvg-id="KANAL D DRAMA.ar" tvg-name="KANAL D DRAMA" CUID="67" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1720111155/uja0cmn8jgkhlnaj0ylf.png" group-title="Argentina TV",KANAL D DRAMA
@@ -291,7 +291,7 @@ https://cdn-zapster-ros.trapemn.tv:1936/Zapster/Adult_Swim.stream/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/95.0.4606.129 Safari/537.36 HxxTV/2.5 (DSG;LG/ESTCV)
 http://205.235.6.29:8000/play/a0y7/index.m3u8?hls
 
-#EXTINF:0 tvg-id="FILM & ARTS.ar" tvg-name="FILM & ARTS" CUID="48" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684346138/os0793nnsdcby18gttcg.png" group-title="Argentina TV",FILM & ARTS
+#EXTINF:0 tvg-id="FilmAndArts.ar" tvg-name="FILM & ARTS" CUID="48" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684346138/os0793nnsdcby18gttcg.png" group-title="Argentina TV",FILM & ARTS
 https://joy.nx-pc.edge-apps.net/hls/9nf94-h29hf-eme9n-iga8e.m3u8
 
 #EXTINF:-1 tvg-id="Lifetime.ar" tvg-logo="https://cdn.bo.flow.com.ar/images/content/60/40/tb5f3wEz9eQjLS4IbOw6bw?tags=CH_LOGO" group-title="VARIEDADES", LIFETIME
@@ -313,10 +313,10 @@ http://181.78.8.199:8000/play/a0k0/index.m3u8
 #EXTINF:0 tvg-id="AMC.ar" tvg-name="AMC" CUID="50" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344432/rpwhd2jsw6f45i468bew.png" group-title="Argentina TV",AMC
 https://joy.nx-pc.edge-apps.net/hls/bi2ih-e4ike-kb3hi-4fhf5.m3u8
 
-#EXTINF:0 tvg-id="MAS CHIC.ar" tvg-name="AMC SERIES" CUID="81" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684346112/bkkh1cckle09ey0yqvyx.png" group-title="Argentina TV",AMC SERIES
+#EXTINF:0 tvg-id="Amc Series.ar" tvg-name="AMC SERIES" CUID="81" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684346112/bkkh1cckle09ey0yqvyx.png" group-title="Argentina TV",AMC SERIES
 https://joy.nx-pc.edge-apps.net/hls/f9em3-fn7h4-a75fc-c056h.m3u8
 
-#EXTINF:0 tvg-id="A3SERIES.ar" tvg-name="A3SERIES" CUID="61" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1682169146/ztlcxgcuqiquwpljsfut.png" group-title="Argentina TV",A3SERIES
+#EXTINF:0 tvg-id="Atreseries.ar" tvg-name="A3SERIES" CUID="61" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1682169146/ztlcxgcuqiquwpljsfut.png" group-title="Argentina TV",A3SERIES
 https://joy.nx-pc.edge-apps.net/hls/e2f1o-66f4a-9m7dn-aphj2.m3u8
 
 #EXTINF:-1 tvg-id="AXN.ar" tvg-logo="https://cdn.bo.flow.com.ar/images/content/60/40/PBAhfCPIZYxtjyckE5YRbg?tags=CH_LOGO" group-title="CINE Y SERIES", AXN
@@ -327,19 +327,19 @@ https://joy.nx-pc.edge-apps.net/hls/e2f1o-66f4a-9m7dn-aphj2.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/95.0.4606.129 Safari/537.36 HxxTV/2.5 (DSG;LG/ESTCV)
 http://181.224.255.210:8001/play/a0m8/index.m3u8?hls
 
-#EXTINF:0 tvg-id="TNT SERIES.ar" tvg-name="TNT SERIES" CUID="53" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684345574/crvpq9vwaupct2wumr9l.png" group-title="Argentina TV",TNT SERIES
+#EXTINF:0 tvg-id="TNT Series.ar" tvg-name="TNT SERIES" CUID="53" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684345574/crvpq9vwaupct2wumr9l.png" group-title="Argentina TV",TNT SERIES
 https://joy.nx-pc.edge-apps.net/hls/o7hff-5j8a5-kfh7n-focci.m3u8
 
-#EXTINF:0 tvg-id="CINE.AR.ar" tvg-name="CINE.AR" CUID="58" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684345516/udplad6zrky9yvhyhat5.png" group-title="Argentina TV",CINE.AR
+#EXTINF:0 tvg-id="CineAr.ar" tvg-name="CINE.AR" CUID="58" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684345516/udplad6zrky9yvhyhat5.png" group-title="Argentina TV",CINE.AR
 https://joy.nx-pc.edge-apps.net/hls/m6l52-i7flc-5bii9-70gkm.m3u8
 
 #EXTINF:0 tvg-id="VOLVER.ar" tvg-name="VOLVER" CUID="57" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684345294/e2f2jre2m3ydeaevxczs.png" group-title="Argentina TV",VOLVER
 https://joy.nx-pc.edge-apps.net/hls/9c3on-i089p-mnmkk-jpi5f.m3u8
 
-#EXTINF:0 tvg-id="A3CINE.ar" tvg-name="A3CINE" CUID="62" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1682169336/gwe0estuudnrotgm0a1t.png" group-title="Argentina TV",A3CINE
+#EXTINF:0 tvg-id="Atrescine.ar" tvg-name="A3CINE" CUID="62" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1682169336/gwe0estuudnrotgm0a1t.png" group-title="Argentina TV",A3CINE
 https://joy.nx-pc.edge-apps.net/hls/kpnai-5f8d4-1pmch-5h5oe.m3u8
 
-#EXTINF:0 tvg-id="EUROPA EUROPA.ar" tvg-name="EUROPA EUROPA" CUID="47" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1738069963/jyv6t42pjooaxfefm25e.png" group-title="Argentina TV",EUROPA EUROPA
+#EXTINF:0 tvg-id="europa europa.ar" tvg-name="EUROPA EUROPA" CUID="47" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1738069963/jyv6t42pjooaxfefm25e.png" group-title="Argentina TV",EUROPA EUROPA
 https://joy.nx-pc.edge-apps.net/hls/caon2-ko5ei-l3gpc-e772c.m3u8
 
 #EXTINF:0 tvg-id="DHE.ar" tvg-name="DHE" CUID="78" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcDmRkdIMcNM8GEajhM_SxqrX4TR3xWtJA_pApMUNEnVI8qGBvb_rjAUOwmZ3_VAE7VIRMBmxvxrXzj7U6kDU9qRIUCQKeORIxhDElltMI_P0e1dHgBQ8bWI49ah79c78ZJsH5-K4mLZ2-cJWt3mWQ1TfVnkRRIwEELPK8zX0WkZ2qb3bJJnOWbs6ushI/s320/DHE.png" group-title="Argentina TV",DHE
@@ -353,7 +353,7 @@ https://joy.nx-pc.edge-apps.net/hls/la1m9-hcg1p-8hcme-1lk16.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/95.0.4606.129 Safari/537.36 HxxTV/2.5 (DSG;LG/ESTCV)
 https://cdn-zapster-ros.trapemn.tv:1936/zapster-hls/cinecanal.stream/playlist.m3u8
 
-#EXTINF:0 tvg-id="CINEMAX.ar" tvg-name="CINEMAX" CUID="43" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344640/awvuauzeynupv9g4w55w.png" group-title="Argentina TV",CINEMAX
+#EXTINF:0 tvg-id="Cinemax.ar" tvg-name="CINEMAX" CUID="43" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344640/awvuauzeynupv9g4w55w.png" group-title="Argentina TV",CINEMAX
 https://joy.nx-pc.edge-apps.net/hls/al2ac-boi6d-kl95l-3n20j.m3u8
 
 #EXTINF:0 tvg-id="FX.ar" tvg-name="FX" CUID="42" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1738861342/mxqccbweqij3th5jni3m.png" group-title="Argentina TV",FX
@@ -428,22 +428,22 @@ https://joy.nx-pc.edge-apps.net/hls/89ak-8f1hh-275b9-3ejih.m3u8
 #EXTINF:0 tvg-id="HBO 2.ar" tvg-name="HBO 2" CUID="69" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344172/ytykblekpiypt6ispkcf.png" group-title="Argentina TV",HBO 2
 https://joy.nx-pc.edge-apps.net/hls/gl2pf-fm42m-ik7ec-acg1b.m3u8
 
-#EXTINF:0 tvg-id="HBO +.ar" tvg-name="HBO +" CUID="70" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344200/cizhn0isnfauczmybgop.png" group-title="Argentina TV",HBO +
+#EXTINF:0 tvg-id="HBO Plus.ar" tvg-name="HBO +" CUID="70" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344200/cizhn0isnfauczmybgop.png" group-title="Argentina TV",HBO +
 https://joy.nx-pc.edge-apps.net/hls/o4k9f-ola22-20be9-69jo9.m3u8
 
-#EXTINF:0 tvg-id="HBO FAMILY.ar" tvg-name="HBO FAMILY" CUID="74" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344187/kzwx3nq6xbfdtbeobib5.png" group-title="Argentina TV",HBO FAMILY
+#EXTINF:0 tvg-id="HBO Family.ar" tvg-name="HBO FAMILY" CUID="74" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344187/kzwx3nq6xbfdtbeobib5.png" group-title="Argentina TV",HBO FAMILY
 https://joy.nx-pc.edge-apps.net/hls/mcl11-2ja70-fnhg5-coojh.m3u8
 
-#EXTINF:0 tvg-id="HBO SIGNATURE.ar" tvg-name="HBO SIGNATURE" CUID="75" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344220/rtvwm504qp58fuhwwrdn.png" group-title="Argentina TV",HBO SIGNATURE
+#EXTINF:0 tvg-id="HBO Signature.ar" tvg-name="HBO SIGNATURE" CUID="75" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344220/rtvwm504qp58fuhwwrdn.png" group-title="Argentina TV",HBO SIGNATURE
 https://joy.nx-pc.edge-apps.net/hls/89n4a-hpa03-mpaah-1jdi4.m3u8
 
-#EXTINF:0 tvg-id="HBO MUNDI.ar" tvg-name="HBO MUNDI" CUID="73" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344600/z0ecxrdo1hm2paiy4vab.png" group-title="Argentina TV",HBO MUNDI
+#EXTINF:0 tvg-id="HBO Mundi.ar" tvg-name="HBO MUNDI" CUID="73" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344600/z0ecxrdo1hm2paiy4vab.png" group-title="Argentina TV",HBO MUNDI
 https://joy.nx-pc.edge-apps.net/hls/c5o8j-78n4c-apc1g-j3ph5.m3u8
 
-#EXTINF:0 tvg-id="HBO POP.ar" tvg-name="HBO POP" CUID="71" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684345430/sj8snppqk04loiqjaaqm.png" group-title="Argentina TV",HBO POP
+#EXTINF:0 tvg-id="HBO Pop.ar" tvg-name="HBO POP" CUID="71" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684345430/sj8snppqk04loiqjaaqm.png" group-title="Argentina TV",HBO POP
 https://joy.nx-pc.edge-apps.net/hls/le3g2-kjc00-e7d3p-m3aoc.m3u8
 
-#EXTINF:0 tvg-id="HBO XTREME.ar" tvg-name="HBO XTREME" CUID="72" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344622/fmxc4uqlul9uqc3pcmxh.png" group-title="Argentina TV",HBO XTREME
+#EXTINF:0 tvg-id="HBO Xtreme.ar" tvg-name="HBO XTREME" CUID="72" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344622/fmxc4uqlul9uqc3pcmxh.png" group-title="Argentina TV",HBO XTREME
 https://joy.nx-pc.edge-apps.net/hls/5o27b-5alop-lcagn-834c8.m3u8
 
 #EXTINF:-1  ch-number="343" tvg-id="Universal Premiere.uy" tvg-logo="https://github.com/masterentertainment/listas/blob/main/logos/UNIPR.png?raw=true" group-title="UNIVERSAL+", Universal Premiere
@@ -553,7 +553,7 @@ http://190.108.83.69:8000/play/a00v/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/95.0.4606.129 Safari/537.36 HxxTV/2.5 (DSG;LG/ESTCV)
 https://cdn-zapster-ros.trapemn.tv:1936/CD-LATAM/TCM.stream/playlist.m3u8
 
-#EXTINF:0 tvg-id="LOVE NATURE.ar" tvg-name="LOVE NATURE" CUID="86" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684345917/n2qqptz2k27lp759s2it.png" group-title="Argentina TV",LOVE NATURE
+#EXTINF:0 tvg-id="Love Nature.ar" tvg-name="LOVE NATURE" CUID="86" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684345917/n2qqptz2k27lp759s2it.png" group-title="Argentina TV",LOVE NATURE
 http://190.108.83.69:8000/play/a085/index.m3u8
 
 #EXTINF:-1 tvg-id="AnimalPlanet.ar" tvg-logo="https://cdn.bo.flow.com.ar/images/content/60/40/CGK4TLWx_s-GVxkGA69uVQ?tags=CH_LOGO" group-title="VARIEDADES", ANIMAL PLANET
@@ -572,7 +572,7 @@ http://45.5.118.152:8000/play/a09l/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/95.0.4606.129 Safari/537.36 HxxTV/2.5 (DSG;LG/ESTCV)
 http://45.130.161.15:8000/play/a033/index.m3u8
 
-#EXTINF:0 tvg-id="DISCOVERY HOME&HEALTH.ar" tvg-name="DISCOVERY HOME&HEALTH" CUID="83" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344394/cq5nr0zp7kdh1mdi2mrv.png" group-title="Argentina TV",DISCOVERY HOME&HEALTH
+#EXTINF:0 tvg-id="DiscoveryHomeAndHealth.ar" tvg-name="DISCOVERY HOME&HEALTH" CUID="83" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344394/cq5nr0zp7kdh1mdi2mrv.png" group-title="Argentina TV",DISCOVERY HOME&HEALTH
 https://joy.nx-pc.edge-apps.net/hls/5ea6f-88j6g-p7811-p312n.m3u8
 
 #EXTINF:-1 tvg-id="InvestigationDiscovery.ar" tvg-logo="https://cdn.bo.flow.com.ar/images/content/60/40/gBiUe3pbTyWkWoJJB6DHjQ?tags=CH_LOGO" group-title="VARIEDADES", DISCOVERY ID
@@ -583,7 +583,7 @@ https://joy.nx-pc.edge-apps.net/hls/5ea6f-88j6g-p7811-p312n.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/95.0.4606.129 Safari/537.36 HxxTV/2.5 (DSG;LG/ESTCV)
 http://186.148.196.100:8000/play/a00n
 
-#EXTINF:0 tvg-id="DISCOVERY TLC.ar" tvg-name="DISCOVERY TLC" CUID="87" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1749408442/tgphkhbrgddkeznerscl.png" group-title="Argentina TV",DISCOVERY TLC
+#EXTINF:0 tvg-id="TLC.ar" tvg-name="DISCOVERY TLC" CUID="87" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1749408442/tgphkhbrgddkeznerscl.png" group-title="Argentina TV",DISCOVERY TLC
 https://joy.nx-pc.edge-apps.net/hls/feo4p-6m8di-39pf4-j1h25.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryWorld.ar" tvg-logo="https://cdn.bo.flow.com.ar/images/content/60/40/Fz_YwSm3N0JTYBmt1pwEJA?tags=CH_LOGO" group-title="VARIEDADES", DISCOVERY WORLD
