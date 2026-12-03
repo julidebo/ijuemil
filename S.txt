@@ -1,4 +1,5 @@
-#EXTM3U   url-tvg="https://www.open-epg.com/files/uruguay2.xml.gz,https://www.open-epg.com/files/argentina.xml.gz,https://github.com/RulexURY/epg/raw/refs/heads/main/epg/github.xml,https://www.open-epg.com/files/uruguay2.xml,https://www.open-epg.com/files/argentina.xml,https://www.open-epg.com/files/argentina4.xml,https://www.open-epg.com/generate/NwtqGHYvwk.xml,https://stratusnex.env.pm/live/epgzip.xml" x-generator="https://stratusnex.com.ar"
+#EXTM3U   url-tvg="https://www.open-epg.com/files/uruguay2.xml.gz,https://www.open-epg.com/files/argentina.xml.gz,https://github.com/RulexURY/epg/raw/refs/heads/main/epg/github.xml.gz,https://www.open-epg.com/files/uruguay2.xml,https://www.open-epg.com/files/argentina.xml,https://www.open-epg.com/files/argentina4.xml,https://www.open-epg.com/generate/NwtqGHYvwk.xml,https://stratusnex.env.pm/live/epgzip.xml,https://api.40mediagroup.com/xmltv/programacion/todos/xmltv.xml" x-generator="https://stratusnex.com.ar"
+ 
 
 
 
