@@ -104,7 +104,7 @@ https://cdn-zapster-ros.trapemn.tv:1936/CD-LATAM/ElTreceHD.stream/playlist.m3u8
 #EXTINF:-1  tvg-id="Canal 3 Rosario.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/22/Eltres_RGB-grad_%28positivo%29.png" group-title="FLOW"  ,Canal 3 ROSARIO
 https://cdn-zapster-ros.trapemn.tv:1936/zapster/El3HD.stream/playlist.m3u8
 
-#EXTINF:-1 group-logo="https://tv.onpower.com.ar/onpower-logo-w300.99c98b422e1245397872.png",tvg-id="180" tvg-name="Telesur" tvg-logo="https://weiss.mc.rocstar.tv/sb/image/196640" group-title="ONPOWER TV VPN ðŸ‡¦ðŸ‡·", Telesur
+#EXTINF:-1 tvg-id="telesur.ar" tvg-name="Telesur" tvg-logo="https://weiss.mc.rocstar.tv/sb/image/196640", Telesur
 #EXTVLCOPT:http-referrer=https://tv.onpower.com.ar/
 #EXTVLCOPT:http-origin=https://tv.onpower.com.ar
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
