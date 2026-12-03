@@ -364,13 +364,8 @@ http://181.78.8.199:8000/play/a0bt/index.m3u8
 #EXTINF:-1 tvg-id="FXMOVIES" tvg-logo="https://www.fmh.la/images/logos_slider/movies.png" group-title="Peliculas", FXMOVIES
 http://38.210.105.10:8000/play/a07s/index.m3u8
 
-#EXTINF:-1 tvg-id="CINE ZOMBIES" tvg-logo="https://e7.pngegg.com/pngimages/327/703/png-clipart-cinema-film-moveis-logo-film.png",CINE ZOMBIES
-http://m3u.tvcluboficial.com/free/ReachBot/Kip/184.m3u8
 
-#EXTINF:-1 tvg-id="CINE TERROR" tvg-logo="https://e7.pngegg.com/pngimages/327/703/png-clipart-cinema-film-moveis-logo-film.png",CINE TERROR
-http://m3u.tvcluboficial.com/free/ReachBot/Kip/181.m3u8
-
-#EXTINF:-1 tvg-id="CINE TERROR 2" tvg-logo="https://e7.pngegg.com/pngimages/327/703/png-clipart-cinema-film-moveis-logo-film.png",CINE TERROR 2
+#EXTINF:-1 tvg-id="CINE TERROR " tvg-logo="https://e7.pngegg.com/pngimages/327/703/png-clipart-cinema-film-moveis-logo-film.png",CINE TERROR 
 https://jmp2.uk/plu-5dcddf1ed95e740009fef7ab.m3u8
 
 #EXTINF:0 tvg-id="CINE PREMIUM.ar" tvg-name="CINE PREMIUM" CUID="76" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684345688/s1gwqr9b7ipbxy4jm2cp.png" group-title="Argentina TV",CINE PREMIUM
@@ -491,12 +486,7 @@ http://38.210.105.10:8000/play/a0hv/index.m3u8
 https://barinaslive1.boldmss.com/UNIVERSAL_REALITY/UNIVERSAL_REALITY.isml/UNIVERSAL_REALITY.m3u8
 
 #EXTINF:-1 tvg-id="StarChannel.ar" tvg-logo="https://cdn.bo.flow.com.ar/images/content/60/40/pp9P0CQ3Tr3saLnk1K2AgQ?tags=CH_LOGO" group-title="CINE Y SERIES", STAR CHANNEL
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=78396693b172158176c33c28f2e7c0b8:1e251112819a34ed691bc3881c64ea4d
-#KODIPROP:inputstream.adaptive.stream_headers=referer=https://webclient.ctcplus.com.ar/
-#KODIPROP:inputstream.adaptive.stream_headers=origin=https://player.sensa.com.ar
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/95.0.4606.129 Safari/537.36 HxxTV/2.5 (DSG;LG/ESTCV)
-https://cdn-zapster-ros.trapemn.tv:1936/CD-LATAM/Starchannel.stream/playlist.m3u8
+https://joy.nx-pc.edge-apps.net/hls/4o7n1-6ig88-demj0-46pkf.m3u8
 
 #EXTINF:-1 tvg-id="Sony.ar" tvg-logo="https://cdn.bo.flow.com.ar/images/content/60/40/C_lt4eueyd65TOmGP5CVxA?tags=CH_LOGO" group-title="CINE Y SERIES", SONY
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -523,9 +513,7 @@ https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
 https://cdn-zapster-ros.trapemn.tv:1936/zapster-hls/space.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TNT.ar" tvg-logo="https://cdn.bo.flow.com.ar/images/content/60/40/HOsbHOrwv4b-eMrGQHgLLw?tags=CH_LOGO" group-title="CINE Y SERIES", TNT
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d20d587dfb19ca3e1cccfabb52c03086:0634a6083a88ea08eea626d773d72956
-https://cdn-zapster-ros.trapemn.tv:1936/CD-LATAM/TNTHD.stream/playlist.m3u8
+https://joy.nx-pc.edge-apps.net/hls/3cfmo-i74jf-j0b2a-bm53n.m3u8
 
 #EXTINF:-1 tvg-id="StudioUniversal.ar" tvg-logo="https://cdn.bo.flow.com.ar/images/content/60/40/wbidhpzmabaDfMcZTc-Wgg?tags=CH_LOGO" group-title="CINE Y SERIES", STUDIO UNIVERSAL
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
