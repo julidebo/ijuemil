@@ -509,17 +509,18 @@ http://181.78.8.199:8000/play/a0bt/index.m3u8
 #EXTINF:-1 tvg-id="FXMOVIES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/FHM.svg/960px-FHM.svg.png" group-title="Peliculas", FXMOVIES
 http://38.210.105.10:8000/play/a07s/index.m3u8
 
-#EXTINF:-1 tvg-id="CINE CLASSIC" tvg-logo="https://e7.pngegg.com/pngimages/327/703/png-clipart-cinema-film-moveis-logo-film.png",CINE CLASSIC
-http://m3u.tvcluboficial.com/free/ReachBot/Kip/159.m3u8
-
-#EXTINF:-1 tvg-id="CINE ZOMBIES" tvg-logo="https://e7.pngegg.com/pngimages/327/703/png-clipart-cinema-film-moveis-logo-film.png",CINE ZOMBIES
-http://m3u.tvcluboficial.com/free/ReachBot/Kip/184.m3u8
-
-#EXTINF:-1 tvg-id="CINE TERROR" tvg-logo="https://e7.pngegg.com/pngimages/327/703/png-clipart-cinema-film-moveis-logo-film.png",CINE TERROR
-http://m3u.tvcluboficial.com/free/ReachBot/Kip/180.m3u8
-
-#EXTINF:-1 tvg-id="CINE TERROR 2" tvg-logo="https://e7.pngegg.com/pngimages/327/703/png-clipart-cinema-film-moveis-logo-film.png",CINE TERROR 2
+#EXTINF:-1 tvg-id="CINE TERROR " tvg-logo="https://e7.pngegg.com/pngimages/327/703/png-clipart-cinema-film-moveis-logo-film.png",CINE TERROR 
 https://jmp2.uk/plu-5dcddf1ed95e740009fef7ab.m3u8
+
+#EXTINF:0 tvg-id="CINE PREMIUM.ar" tvg-name="CINE PREMIUM" CUID="76" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684345688/s1gwqr9b7ipbxy4jm2cp.png" group-title="Argentina TV",CINE PREMIUM
+https://joy.nx-pc.edge-apps.net/hls/d4bhf-fflam-b5fon-7kcff.m3u8
+
+#EXTINF:0 tvg-id="CINE FAMILIAR.ar" tvg-name="CINE FAMILIAR" CUID="77" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684345713/ikagari0fl7tttbrotfb.png" group-title="Argentina TV",CINE FAMILIAR
+https://joy.nx-pc.edge-apps.net/hls/14nj5-o3nib-lfdgo-ha1ib.m3u8
+
+#EXTINF:0 tvg-id="CINE HISPANO.ar" tvg-name="CINE HISPANO" CUID="78" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684345736/dustkhfhwtbduu0zrl5n.png" group-title="Argentina TV",CINE HISPANO
+https://joy.nx-pc.edge-apps.net/hls/pf7b-4746p-o4dp5-5angp.m3u8
+
 
 #EXTINF:0 tvg-id="ENT Channel" group-title="ENT Pack" tvg-logo="https://www.40mediagroup.com/images/channels/ent-channel.png", ENT Channel
 #EXTVLCOPT:network-caching=1000
