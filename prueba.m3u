@@ -1,0 +1,283 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="CH0100000000067" tvg-name="A la Cocina TV" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMDY3X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797059152641" group-title="Locales & Noticias;Series & Shows",A la Cocina TV
+https://dtvott-tbx.akamaized.net/dtv-live_1006-allacocina/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000064" tvg-name="A&E" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMDY0X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797097396236" group-title="Series & Shows",A&E
+https://1003-aws-da-mt.akamaized.net/v1/master/dffceb859a31f14d0ed059ef6b4e2e4d850e60b1/livh_1003/1003_A_E_HD_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000001132" tvg-name="ADN Noticias" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAxMTMyX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797059521443" group-title="Locales & Noticias",ADN Noticias
+https://api-ott-azteca-azt.ottera.tv/loggingmediaurlpassthrough/a.m3u8?version=12&id=664&partner=directv?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000039" tvg-name="Adult Swim" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMDM5X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797093225428" group-title="Series & Shows",Adult Swim
+https://dtvott-tbx.akamaized.net/dtv-live_1234-adultswim/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000068" tvg-name="AMC" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMDY4X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797098897917" group-title="Series & Shows",AMC
+https://dtvott-tbx.akamaized.net/dtv-live_1007-amc/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000216" tvg-name="AMC Series" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/884x202/Y2gwMTAwMDAwMDAwMjE2X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_884x202.png?timestamp=1797059427192" group-title="Series & Shows",AMC Series
+https://dtvott-tbx.akamaized.net/dtv-live_1161-amcseries/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000070" tvg-name="AMERICA 24" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMDcwX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797101301677" group-title="Locales & Noticias",AMERICA 24
+https://1009-aws.akamaized.net/1009_A24_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000071" tvg-name="America TV" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/3200x2400/Y2gwMTAwMDAwMDAwMDcxX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_3200x2400.png?timestamp=1797101302304" group-title="Series & Shows;Locales & Noticias",America TV
+https://1010-aws-da-bpk.vrioott.com/f9028faec74be6ecf7a54b2e82ccbdd0/out/v1/VRIO_CHANNELS/1010_AMERICA_TV_HD/1010_AMERICA_TV_HD_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000074" tvg-name="Animal Planet" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMDc0X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797078803467" group-title="Series & Shows",Animal Planet
+https://dtvott-tbx.akamaized.net/dtv-live_1013-animalplanetmex/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000075" tvg-name="Antena 3" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x360/Y2gwMTAwMDAwMDAwMDc1X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x360.png?timestamp=1797100395131" group-title="Series & Shows",Antena 3
+https://dtvott-tbx.akamaized.net/dtv-live_1014-antena3/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000330" tvg-name="Argentina/12" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x202/Y2gwMTAwMDAwMDAwMzMwX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x202.png?timestamp=1797101302310" group-title="Locales & Noticias",Argentina/12
+https://dtvott-tbx.akamaized.net/dtv-live_1274-ar12/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000076" tvg-name="Atreseries" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x360/Y2gwMTAwMDAwMDAwMDc2X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x360.png?timestamp=1797100395093" group-title="Series & Shows",Atreseries
+https://dtvott-tbx.akamaized.net/dtv-live_1015-atresseries/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000080" tvg-name="AXN" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/3200x2400/Y2gwMTAwMDAwMDAwMDgwX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_3200x2400.png?timestamp=1797083946114" group-title="Series & Shows",AXN
+https://dtvott-tbx.akamaized.net/dtv-live_1019-axnhd/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000081" tvg-name="Azteca Cinema" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x180/Y2gwMTAwMDAwMDAwMDgxX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x180.png?timestamp=1797083596829" group-title="Peliculas",Azteca Cinema
+https://dtvott-tbx.akamaized.net/dtv-live_1020-aztecacinema/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000082" tvg-name="Azteca Clic" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x212/Y2gwMTAwMDAwMDAwMDgyX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x212.png?timestamp=1797059170333" group-title="Series & Shows",Azteca Clic
+https://dtvott-tbx.akamaized.net/dtv-live_1021-aztecaclic/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000083" tvg-name="Azteca Corazón" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x105/Y2gwMTAwMDAwMDAwMDgzX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x105.png?timestamp=1797102494376" group-title="Series & Shows",Azteca Corazón
+https://dtvott-tbx.akamaized.net/dtv-live_1022-aztecacorazon/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000084" tvg-name="Azteca Internacional" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x141/Y2gwMTAwMDAwMDAwMDg0X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x141.png?timestamp=1797102799918" group-title="Locales & Noticias",Azteca Internacional
+https://dtvott-tbx.akamaized.net/dtv-live_1023-aztecamundo/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000085" tvg-name="Baby TV" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x311/Y2gwMTAwMDAwMDAwMDg1X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x311.png?timestamp=1797059172357" group-title="Kids",Baby TV
+https://dtvott-tbx.akamaized.net/dtv-live_1024-babytv/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000086" tvg-name="Bloomberg" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMDg2X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797097395806" group-title="Locales & Noticias",Bloomberg
+https://dtvott-tbx.akamaized.net/dtv-live_1025-bloomberg/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000089" tvg-name="C5N Canal 5 Noticias" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/300x300/Y2gwMTAwMDAwMDAwMDg5X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_300x300.png?timestamp=1797094095307" group-title="Locales & Noticias",C5N Canal 5 Noticias
+https://1028-aws.akamaized.net/1028_C5N_CANAL_5_NOTICIAS_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000092" tvg-name="Canal 26" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMDkyX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797059184042" group-title="Locales & Noticias",Canal 26
+https://dtvott-tbx.akamaized.net/dtv-live_1031-canal26/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000094" tvg-name="Canal A" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/276x290/Y2gwMTAwMDAwMDAwMDk0X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_276x290.png?timestamp=1797097396010" group-title="Locales & Noticias",Canal A
+https://dtvott-tbx.akamaized.net/dtv-live_1033-canala/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000001063" tvg-name="Caracol MIX" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x149/Y2gwMTAwMDAwMDAxMDYzX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x149.png?timestamp=1797093235938" group-title="Series & Shows",Caracol MIX
+https://api-ott.caracoltv.com/loggingmediaurlpassthrough/a.m3u8?version=12&id=13&partner=directv?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000098" tvg-name="Cartoon Network" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMDk4X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797093209034" group-title="Kids",Cartoon Network
+https://dtvott-tbx.akamaized.net/dtv-live_1037-cartoonnetwork/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000087" tvg-name="Cartoonito" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMDg3X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797092911177" group-title="Kids",Cartoonito
+https://dtvott-tbx.akamaized.net/dtv-live_1026-cartoonito/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000407" tvg-name="CGTN" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x255/Y2gwMTAwMDAwMDAwNDA3X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x255.png?timestamp=1797059617882" group-title="Locales & Noticias",CGTN
+https://dtvott-tbx.akamaized.net/dtv-live_1304-cgtne/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000104" tvg-name="Cinecanal Colombia" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTA0X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797059206574" group-title="Peliculas",Cinecanal Colombia
+https://1043-aws.akamaized.net/1043_CINECANAL_COLOMBIA_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000107" tvg-name="Cinemax" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTA3X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797102195299" group-title="Peliculas",Cinemax
+https://1046-aws-da-bpk.vrioott.com/f9028faec74be6ece07b71da6d75686f/out/v1/VRIO_CHANNELS/1046_CINEMAX_HD/1046_CINEMAX_HD_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000111" tvg-name="CNN en Español" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/192x144/Y2gwMTAwMDAwMDAwMTExX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_192x144.png?timestamp=1797100695742" group-title="Locales & Noticias",CNN en Español
+https://dtvott-tbx.akamaized.net/dtv-live_1050-cnnespanol/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000112" tvg-name="CNN Internacional" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/192x144/Y2gwMTAwMDAwMDAwMTEyX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_192x144.png?timestamp=1797100695376" group-title="Locales & Noticias",CNN Internacional
+https://dtvott-tbx.akamaized.net/dtv-live_1051-cnni/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000114" tvg-name="Comedy Central" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTE0X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797061394359" group-title="Series & Shows",Comedy Central
+https://dtvott-tbx.akamaized.net/dtv-live_1053-comedycentralmex/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000001131" tvg-name="Conecta" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAxMTMxX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797059521370" group-title="Series & Shows",Conecta
+https://api-ott-azteca-azt.ottera.tv/loggingmediaurlpassthrough/a.m3u8?version=12&id=63&partner=directv?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000116" tvg-name="Cronica TV" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTE2X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797101302288" group-title="Locales & Noticias",Cronica TV
+https://dtvott-tbx.akamaized.net/Live_1055/index.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000410" tvg-name="Daystar" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x202/Y2gwMTAwMDAwMDAwNDEwX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x202.png?timestamp=1797059618666" group-title="Locales & Noticias",Daystar
+https://dtvott-tbx.akamaized.net/dtv-live_1306-daystar/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000412" tvg-name="Defiance Channel" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x202/Y2gwMTAwMDAwMDAwNDEyX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x202.png?timestamp=1797059619012" group-title="Locales & Noticias",Defiance Channel
+https://5000-fast-aws-da-mt-h.vrioott.com/v1/master/f761a4100cd1d44ec919aa9543945ae7f63d684e/livh_5000/playlist.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000010" tvg-name="DeporTV" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMDEwX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797101603993" group-title="Deportes",DeporTV
+https://dtvott-tbx.akamaized.net/Live_1056/index.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000020" tvg-name="Discovery Channel" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMDIwX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797078801830" group-title="Series & Shows",Discovery Channel
+https://1073-aws.akamaized.net/1073_DISCOVERY_CHANNEL_HD_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000015" tvg-name="Discovery Home & Health" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMDE1X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797100395159" group-title="Series & Shows",Discovery Home & Health
+https://1075-aws.akamaized.net/1075_DISCOVERY_HOME_HEALTH_HD_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000117" tvg-name="Discovery ID" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTE3X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797093236714" group-title="Series & Shows",Discovery ID
+https://dtvott-tbx.akamaized.net/dtv-live_1077-discoveryid/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000142" tvg-name="Discovery Kids" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/250x250/Y2gwMTAwMDAwMDAwMTQyX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_250x250.png?timestamp=1797101596024" group-title="Kids",Discovery Kids
+https://dtvott-tbx.akamaized.net/dtv-live_1079-discoverykids/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000118" tvg-name="Discovery Theater" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTE4X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797078806540" group-title="Series & Shows",Discovery Theater
+https://dtvott-tbx.akamaized.net/dtv-live_1080-discoverytheater/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000140" tvg-name="Discovery Turbo" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/192x144/Y2gwMTAwMDAwMDAwMTQwX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_192x144.png?timestamp=1797093216348" group-title="Series & Shows",Discovery Turbo
+https://dtvott-tbx.akamaized.net/dtv-live_1081-discoveryturbo/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000119" tvg-name="Discovery World" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTE5X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797078803134" group-title="Series & Shows",Discovery World
+https://dtvott-tbx.akamaized.net/dtv-live_1082-discoveryworld/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000141" tvg-name="Disney Channel" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x153/Y2gwMTAwMDAwMDAwMTQxX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x153.png?timestamp=1797087798577" group-title="Kids",Disney Channel
+https://dtvott-tbx.akamaized.net/dtv-live_1084-disneysur/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000146" tvg-name="Disney Jr (Sur)" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTQ2X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797059305033" group-title="Kids",Disney Jr (Sur)
+https://dtvott-tbx.akamaized.net/dtv-live_1087-disneyjuniorsur/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000315" tvg-name="DNEWS" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMzE1X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797059597798" group-title="Locales & Noticias",DNEWS
+https://1264-aws-da-mt-h.vrioott.com/v1/master/dffceb859a31f14d0ed059ef6b4e2e4d850e60b1/livh_1264/1264_DNEWS_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000331" tvg-name="DShow" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMzMxX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797059598854" group-title="Series & Shows",DShow
+https://1276-aws-da-mt-h.vrioott.com/v1/master/dffceb859a31f14d0ed059ef6b4e2e4d850e60b1/livh_1276/1276_DSHOW_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000139" tvg-name="DSPORTS +" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTM5X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797101596905" group-title="Deportes",DSPORTS +
+https://1071-aws-da-mt-h.vrioott.com/v1/master/dffceb859a31f14d0ed059ef6b4e2e4d850e60b1/livh_1071/1071_DIRECTV_SPORTS_HD_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000128" tvg-name="DSPORTS 2" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTI4X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797101893281" group-title="Deportes",DSPORTS 2
+https://1063-aws-da-mt.akamaized.net/v1/master/dffceb859a31f14d0ed059ef6b4e2e4d850e60b1/livh_1063/1063_DIRECTV_SPORTS_2_HD_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000021" tvg-name="DSPORTS ARG" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMDIxX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797103698381" group-title="Deportes",DSPORTS ARG
+https://1057-aws-da-mt-h.vrioott.com/v1/master/dffceb859a31f14d0ed059ef6b4e2e4d850e60b1/livh_1057/1057_DIRECTV_SPORTS_ARG_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000130" tvg-name="DSPORTS EVENTOS 1" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTMwX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797059194134" group-title="Deportes",DSPORTS EVENTOS 1
+https://1064-tbx.vrioott.com/Live_1064/index.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000131" tvg-name="DSPORTS EVENTOS 3" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/1440x1080/Y2gwMTAwMDAwMDAwMTMxX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_1440x1080.png?timestamp=1797094397141" group-title="Deportes",DSPORTS EVENTOS 3
+https://1066-tbx.vrioott.com/Live_1066/index.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000313" tvg-name="DSPORTS RADIO" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMzEzX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797067699365" group-title="Deportes",DSPORTS RADIO
+https://1262-aws.akamaized.net/1262_DSPORTS_RADIO_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000149" tvg-name="E! Entertainment " tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTQ5X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797059318162" group-title="Series & Shows",E! Entertainment 
+https://dtvott-tbx.akamaized.net/dtv-live_1090-eentertainment/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000001106" tvg-name="Earth Day 365 en Español" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAxMTA2X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797059628523" group-title="Series & Shows",Earth Day 365 en Español
+https://lotus.stingray.com/ads/earthday-earthspa-montreal/directv/master.m3u8?width=1920&height=1080&contentUrl=https%3A%2F%2Fwww.directvgo.com%2Fhome%2Flive%2F&domain=directvgo.com&appDomain=directvgo.com&gdpr=0&coppa=0&minAdDurationSec=5&maxAdDurationSec=20&placement=1&skip=0&autoplay=1&mute=0&language=es&channelName=Earth%20Day%20365%20en%20Espa%C3%B1ol&channelGenre=Nature%20%26%20Environment&iabCategory=IAB5?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000151" tvg-name="El Gourmet" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTUxX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797059322986" group-title="Series & Shows",El Gourmet
+https://dtvott-tbx.akamaized.net/dtv-live_1093-elgourmet/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000093" tvg-name="El Nueve" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMDkzX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797103698655" group-title="Locales & Noticias",El Nueve
+https://1032-aws-da-mt.akamaized.net/v1/master/dffceb859a31f14d0ed059ef6b4e2e4d850e60b1/livh_1032/1032_CANAL_9_HD_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000001004" tvg-name="El Reino Infantil" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x360/Y2gwMTAwMDAwMDAxMDA0X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x360.png?timestamp=1797059615035" group-title="Kids",El Reino Infantil
+https://dtvott-tbx.akamaized.net/dtv-live_1311-elreinoinfantil/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000152" tvg-name="El Trece" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTUyX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797103698668" group-title="Locales & Noticias",El Trece
+https://1095-aws.akamaized.net/1095_EL_TRECE_HD_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000155" tvg-name="Encuentro" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/270x270/Y2gwMTAwMDAwMDAwMTU1X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_270x270.png?timestamp=1797075495745" group-title="Locales & Noticias",Encuentro
+https://dtvott-tbx.akamaized.net/dtv-live_1096-encuentro/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000396" tvg-name="Eplus" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x180/Y2gwMTAwMDAwMDAwMzk2X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x180.png?timestamp=1797097700577" group-title="Kids",Eplus
+https://dtvott-tbx.akamaized.net/Live_1298/index.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000016" tvg-name="ESPN 2 Argentina" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMDE2X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797103698818" group-title="Deportes",ESPN 2 Argentina
+https://1099-aws-da-mt-h.vrioott.com/v1/master/dffceb859a31f14d0ed059ef6b4e2e4d850e60b1/livh_1099/1099_ESPN_2_ARGENTINA_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000163" tvg-name="ESPN 3 Sur" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTYzX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797103699015" group-title="Deportes",ESPN 3 Sur
+https://1103-aws-da-mt-h.vrioott.com/v1/master/dffceb859a31f14d0ed059ef6b4e2e4d850e60b1/livh_1103/1103_ESPN_3_SUR_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000161" tvg-name="ESPN 4" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTYxX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797103095400" group-title="Deportes",ESPN 4
+https://1107-aws.akamaized.net/1107_ESPN_4_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000162" tvg-name="ESPN Argentina" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTYyX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797103698819" group-title="Deportes",ESPN Argentina
+https://1104-aws-da-mt-h.vrioott.com/v1/master/dffceb859a31f14d0ed059ef6b4e2e4d850e60b1/livh_1104/1104_ESPN_ARGENTINA_HD_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000182" tvg-name="ESPN Premium ARG" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTgyX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797103697068" group-title="Premium;Deportes",ESPN Premium ARG
+https://1125-aws-da-mt-h.vrioott.com/v1/master/dffceb859a31f14d0ed059ef6b4e2e4d850e60b1/livh_1125/1125_ESPN_PREMIUM_ARG_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000171" tvg-name="Food Network" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTcxX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797083943665" group-title="Series & Shows",Food Network
+https://dtvott-tbx.akamaized.net/dtv-live_1113-foodnetwork/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000172" tvg-name="Fox News Channel" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTcyX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797096194667" group-title="Locales & Noticias",Fox News Channel
+https://dtvott-tbx.akamaized.net/dtv-live_1114-foxnews/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000335" tvg-name="Fox Sports 2 Argentina" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMzM1X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797094993887" group-title="Deportes",Fox Sports 2 Argentina
+https://dtvott-tbx.akamaized.net/dtv-live_1281-foxsports2arg/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000336" tvg-name="Fox Sports 3 Argentina" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMzM2X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797103096364" group-title="Deportes",Fox Sports 3 Argentina
+https://dtvott-tbx.akamaized.net/dtv-live_1280-foxsports3arg/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000177" tvg-name="Fox Sports Argentina" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTc3X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797101598848" group-title="Deportes",Fox Sports Argentina
+https://1118-aws.akamaized.net/1118_FOX_SPORTS_ARGENTINA_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000420" tvg-name="France 24" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x450/Y2gwMTAwMDAwMDAwNDIwX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x450.png?timestamp=1797059619261" group-title="Locales & Noticias",France 24
+https://dtvott-tbx.akamaized.net/dtv-live_1308-france24/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000392" tvg-name="Free TV Acción" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMzkyX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797064117869" group-title="Series & Shows;Peliculas",Free TV Acción
+https://api-ott-oly-fv.ottera.tv/loggingmediaurlpassthrough/a.m3u8?version=12&id=19361&partner=directv?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000388" tvg-name="Free TV Drama" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMzg4X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797078517001" group-title="Series & Shows;Peliculas",Free TV Drama
+https://api-ott-oly-fv.ottera.tv/loggingmediaurlpassthrough/a.m3u8?version=12&id=19353&partner=directv?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000394" tvg-name="Free TV Estelar" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMzk0X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797083597173" group-title="Peliculas;Series & Shows",Free TV Estelar
+https://api-ott-oly-fv.ottera.tv/loggingmediaurlpassthrough/a.m3u8?version=12&id=16532&partner=directv?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000001019" tvg-name="Free TV Live" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/3200x2400/Y2gwMTAwMDAwMDAxMDE5X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_3200x2400.png?timestamp=1797083598139" group-title="Peliculas;Series & Shows",Free TV Live
+https://api-ott-oly-fv.ottera.tv/loggingmediaurlpassthrough/a.m3u8?version=12&id=19357&partner=directv?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000001128" tvg-name="Free TV Sureño" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAxMTI4X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797083597477" group-title="Peliculas",Free TV Sureño
+https://api-ott-oly-fv.ottera.tv/loggingmediaurlpassthrough/a.m3u8?version=12&id=16417&partner=directv?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000391" tvg-name="Free TV Terror" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMzkxX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797083597483" group-title="Peliculas;Series & Shows",Free TV Terror
+https://api-ott-oly-fv.ottera.tv/loggingmediaurlpassthrough/a.m3u8?version=12&id=19363&partner=directv?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000186" tvg-name="FX Colombia" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTg2X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797059352239" group-title="Peliculas;Series & Shows",FX Colombia
+https://1129-aws.akamaized.net/1129_FX_COLOMBIA_HD_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000001102" tvg-name="Goal TV" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x240/Y2gwMTAwMDAwMDAxMTAyX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x240.png?timestamp=1797059627333" group-title="Deportes",Goal TV
+https://direct.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/ea23986f-330c-4ad0-8c94-cf9082def971/manifest.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000194" tvg-name="Golf Channel" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/270x68/Y2gwMTAwMDAwMDAwMTk0X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_270x68.png?timestamp=1797100395198" group-title="Deportes",Golf Channel
+https://dtvott-tbx.akamaized.net/dtv-live_1135-golfchannel/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000017" tvg-name="HBO" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/333x250/Y2gwMTAwMDAwMDAwMDE3X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_333x250.png?timestamp=1797102193697" group-title="Peliculas;Series & Shows",HBO
+https://dtvott-tbx.akamaized.net/dtv-live_1140-hbo/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000196" tvg-name="HBO 2" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/333x250/Y2gwMTAwMDAwMDAwMTk2X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_333x250.png?timestamp=1797102193677" group-title="Series & Shows;Peliculas",HBO 2
+https://dtvott-tbx.akamaized.net/dtv-live_1137-hbo2/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000195" tvg-name="HBO Family" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/270x203/Y2gwMTAwMDAwMDAwMTk1X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_270x203.png?timestamp=1797101596480" group-title="Peliculas;Series & Shows",HBO Family
+https://dtvott-tbx.akamaized.net/dtv-live_1139-hbofamily/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000197" tvg-name="HBO Plus" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTk3X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797102197119" group-title="Peliculas;Series & Shows",HBO Plus
+https://dtvott-tbx.akamaized.net/dtv-live_1141-hboplus/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000201" tvg-name="HBO Signature" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMjAxX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797101300875" group-title="Peliculas;Series & Shows",HBO Signature
+https://dtvott-tbx.akamaized.net/dtv-live_1143-hbosignature/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000203" tvg-name="HGTV" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/333x250/Y2gwMTAwMDAwMDAwMjAzX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_333x250.png?timestamp=1797093239170" group-title="Series & Shows",HGTV
+https://dtvott-tbx.akamaized.net/dtv-live_1144-hgtv/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000019" tvg-name="History 2" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMDE5X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797059010905" group-title="Series & Shows",History 2
+https://dtvott-tbx.akamaized.net/dtv-live_1147-history2/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000202" tvg-name="History Channel" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMjAyX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797097396233" group-title="Series & Shows",History Channel
+https://1148-aws.akamaized.net/1148_HISTORY_HD_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000018" tvg-name="HOLA TV" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/280x70/Y2gwMTAwMDAwMDAwMDE4X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_280x70.png?timestamp=1797100395092" group-title="Series & Shows",HOLA TV
+https://dtvott-tbx.akamaized.net/dtv-live_1149-holatv/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000344" tvg-name="KZO" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x179/Y2gwMTAwMDAwMDAwMzQ0X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x179.png?timestamp=1797101302309" group-title="Locales & Noticias",KZO
+https://dtvott-tbx.akamaized.net/dtv-live_1286-kzo/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000210" tvg-name="La Nacion +" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/270x162/Y2gwMTAwMDAwMDAwMjEwX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_270x162.png?timestamp=1797079097947" group-title="Locales & Noticias",La Nacion +
+https://1154-aws.akamaized.net/1154_LA_NACION_HD_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000214" tvg-name="La TV Publica" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMjE0X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797103698419" group-title="Locales & Noticias",La TV Publica
+https://dtvott-tbx.akamaized.net/dtv-live_1156-latvpublica/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000001129" tvg-name="Latidos" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAxMTI5X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797059532575" group-title="Series & Shows",Latidos
+https://api-ott-azteca-azt.ottera.tv/loggingmediaurlpassthrough/a.m3u8?version=12&id=61&partner=directv?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000215" tvg-name="Lifetime" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMjE1X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797097396298" group-title="Series & Shows;Peliculas",Lifetime
+https://dtvott-tbx.akamaized.net/dtv-live_1159-lifetimehd/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000211" tvg-name="Magazine" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMjExX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797094096304" group-title="Series & Shows",Magazine
+https://dtvott-tbx.akamaized.net/dtv-live_1160-ciudadmagazine/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000398" tvg-name="Mega Noticias" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x164/Y2gwMTAwMDAwMDAwMzk4X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x164.png?timestamp=1797100397522" group-title="Locales & Noticias",Mega Noticias
+https://dtvott-tbx.akamaized.net/dtv-live_1300-meganoticias/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000399" tvg-name="Mega Tiempo" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/229x227/Y2gwMTAwMDAwMDAwMzk5X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_229x227.png?timestamp=1797103704576" group-title="Locales & Noticias",Mega Tiempo
+https://dtvott-tbx.akamaized.net/dtv-live_1299-megatiempo/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000001005" tvg-name="Morbido TV" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x125/Y2gwMTAwMDAwMDAxMDA1X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x125.png?timestamp=1797083597502" group-title="Series & Shows;Peliculas",Morbido TV
+https://dtvott-tbx.akamaized.net/dtv-live_1312-morbidotv/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000222" tvg-name="MTV" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/3200x2400/Y2gwMTAwMDAwMDAwMjIyX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_3200x2400.png?timestamp=1797059540843" group-title="Series & Shows",MTV
+https://1165-tbx-vos.vrioott.com/dtv-live_1165-mtv/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000223" tvg-name="National Geographic" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMjIzX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797059547052" group-title="Series & Shows",National Geographic
+https://dtvott-tbx.akamaized.net/Live_1168/index.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000225" tvg-name="Net TV" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMjI1X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797101301676" group-title="Locales & Noticias",Net TV
+https://dtvott-tbx.akamaized.net/dtv-live_1172-nettv/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000395" tvg-name="Newsmax" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMzk1X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797059611204" group-title="Locales & Noticias",Newsmax
+https://dtvott-tbx.akamaized.net/dtv-live_1297-newsmax/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000226" tvg-name="Nick Jr." tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMjI2X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797081797654" group-title="Kids",Nick Jr.
+https://1173-tbx-vos.vrioott.com/dtv-live_1173-nickjunior/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000229" tvg-name="Nickelodeon" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMjI5X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797072193741" group-title="Kids",Nickelodeon
+https://1175-tbx-vos.vrioott.com/dtv-live_1175-nickelodeon/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000001130" tvg-name="Nitro" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAxMTMwX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797059529938" group-title="Deportes",Nitro
+https://api-ott-azteca-azt.ottera.tv/loggingmediaurlpassthrough/a.m3u8?version=12&id=823&partner=directv?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000421" tvg-name="Plim Plim" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x139/Y2gwMTAwMDAwMDAwNDIxX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x139.png?timestamp=1797059614157" group-title="Kids",Plim Plim
+https://dtvott-tbx.akamaized.net/dtv-live_1309-plimplim/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000001105" tvg-name="Qello Concerts" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAxMTA1X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797059628907" group-title="Series & Shows",Qello Concerts
+https://lotus.stingray.com/ads/qello-qello003-montreal/directv/master.m3u8?width=1920&height=1080&contentUrl=https%3A%2F%2Fwww.directvgo.com%2Fhome%2Flive%2F&domain=directvgo.com&appDomain=directvgo.com&gdpr=0&coppa=0&minAdDurationSec=5&maxAdDurationSec=20&placement=1&skip=0&autoplay=1&mute=0&language=es&channelName=Qello%20Concerts&channelGenre=Music&iabCategory=IAB1-6?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000238" tvg-name="Quiero Musica en Mi Idioma" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x288/Y2gwMTAwMDAwMDAwMjM4X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x288.png?timestamp=1797059564532" group-title="Locales & Noticias",Quiero Musica en Mi Idioma
+https://dtvott-tbx.akamaized.net/dtv-live_1183-qmusicatv/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000239" tvg-name="RAI" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMjM5X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797084496160" group-title="Locales & Noticias;Series & Shows",RAI
+https://dtvott-tbx.akamaized.net/dtv-live_1184-rai/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000001025" tvg-name="RCN Mas" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/2048x1151/Y2gwMTAwMDAwMDAxMDI1X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_2048x1151.png?timestamp=1797059626404" group-title="Series & Shows",RCN Mas
+https://5001-aws-da-mt-h.vrioott.com/v1/master/dffceb859a31f14d0ed059ef6b4e2e4d850e60b1/livh_5001/FAST_RCN_MAS_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000001026" tvg-name="RCN Noticias" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/533x533/Y2gwMTAwMDAwMDAxMDI2X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_533x533.png?timestamp=1797059543497" group-title="Locales & Noticias",RCN Noticias
+https://5002-aws-da-mt-h.vrioott.com/v1/master/dffceb859a31f14d0ed059ef6b4e2e4d850e60b1/livh_5002/FAST_RCN_NOTICIAS_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000247" tvg-name="Sony" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMjQ3X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797098897627" group-title="Series & Shows",Sony
+https://1190-aws-da-mt.akamaized.net/v1/master/dffceb859a31f14d0ed059ef6b4e2e4d850e60b1/livh_1190/1190_SONY_ENTERTAINMENT_HD_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000312" tvg-name="Sony Movies" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMzEyX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797101596896" group-title="Peliculas",Sony Movies
+https://dtvott-tbx.akamaized.net/dtv-live_1263-sonymovies/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000246" tvg-name="Space (Sur)" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMjQ2X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797102195505" group-title="Series & Shows",Space (Sur)
+https://1193-aws-da-mt.akamaized.net/v1/master/dffceb859a31f14d0ed059ef6b4e2e4d850e60b1/livh_1193/1193_SPACE_SUR_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000249" tvg-name="Star Channel (South)" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMjQ5X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797059573297" group-title="Series & Shows;Peliculas",Star Channel (South)
+https://1196-tbx-vos.vrioott.com/dtv-live_1196-starchannelarg/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000259" tvg-name="Studio Universal" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMjU5X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797089296483" group-title="Peliculas",Studio Universal
+https://1210-aws.akamaized.net/1210_STUDIO_UNIVERSAL_HD_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000001064" tvg-name="Tastemade" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x82/Y2gwMTAwMDAwMDAxMDY0X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x82.png?timestamp=1797059628887" group-title="Series & Shows",Tastemade
+https://amg27441-amg27441c5-amgplt0530.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg27441-amg27441c5-amgplt0530/playlist.m3u8?coppa=0?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000001065" tvg-name="Tastemade Viajes" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x180/Y2gwMTAwMDAwMDAxMDY1X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x180.png?timestamp=1797059629632" group-title="Series & Shows",Tastemade Viajes
+https://amg27441-amg27441c4-amgplt0530.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg27441-amg27441c4-amgplt0530/playlist.m3u8?coppa=0?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000051" tvg-name="Telefe" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMDUxX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797101302248" group-title="Locales & Noticias",Telefe
+https://1216-aws-da-bpk.vrioott.com/f9028faec74be6ec472c7c9f6077f416/out/v1/VRIO_CHANNELS/1216_TELEFE_HD/1216_TELEFE_HD_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000052" tvg-name="Telemundo Internacional" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x349/Y2gwMTAwMDAwMDAwMDUyX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x349.png?timestamp=1797059079575" group-title="Locales & Noticias",Telemundo Internacional
+https://dtvott-tbx.akamaized.net/Live_1217/index.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000050" tvg-name="TLC" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMDUwX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797093227052" group-title="Series & Shows",TLC
+https://dtvott-tbx.akamaized.net/dtv-live_1224-tlchd/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000046" tvg-name="TNT" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMDQ2X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797101603426" group-title="Peliculas;Series & Shows",TNT
+https://1227-aws.akamaized.net/1227_TNT_HD_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000053" tvg-name="TNT Novelas" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x101/Y2gwMTAwMDAwMDAwMDUzX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x101.png?timestamp=1797093226997" group-title="Peliculas;Series & Shows",TNT Novelas
+https://1212-tbx-vos.vrioott.com/dtv-live_1212-tntnovelas/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000044" tvg-name="TNT Series" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x125/Y2gwMTAwMDAwMDAwMDQ0X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x125.png?timestamp=1797083945651" group-title="Series & Shows",TNT Series
+https://1229-aws-da-bpk.vrioott.com/f9028faec74be6ec04d127a47ea3a7ba/out/v1/VRIO_CHANNELS/1229_TNT_SERIES_HD/1229_TNT_SERIES_HD_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000040" tvg-name="TNT Sports Argentina" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMDQwX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797101598484" group-title="Premium;Deportes",TNT Sports Argentina
+https://1233-aws.vrioott.com/1233_TNT_SPORTS_ARG_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000048" tvg-name="Todo Noticias." tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x160/Y2gwMTAwMDAwMDAwMDQ4X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x160.png?timestamp=1797059040602" group-title="Locales & Noticias",Todo Noticias.
+https://1225-aws.akamaized.net/1225_TN_NOTICIAS_HD_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000036" tvg-name="TyC Sports" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x86/Y2gwMTAwMDAwMDAwMDM2X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x86.png?timestamp=1797103698366" group-title="Deportes",TyC Sports
+https://1240-aws-da-mt.akamaized.net/v1/master/dffceb859a31f14d0ed059ef6b4e2e4d850e60b1/livh_1240/1240_TYC_SPORTS_HD_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000733" tvg-name="UFC" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x125/Y2gwMTAwMDAwMDAwNzMzX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x125.png?timestamp=1797059544436" group-title="Deportes",UFC
+https://1310-aws.akamaized.net/1310_UFC_SSLA_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000031" tvg-name="Universal Channel (South)" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMDMxX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797100395124" group-title="Peliculas;Series & Shows",Universal Channel (South)
+https://1243-aws.akamaized.net/1243_UNIVERSAL_CHANNEL_HD_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000268" tvg-name="Universal Cinema" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMjY4X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797098897792" group-title="Peliculas;Series & Shows",Universal Cinema
+https://dtvott-tbx.akamaized.net/dtv-live_1253-universalcinema/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000316" tvg-name="Universal Cinema (Oeste)" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMzE2X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797098897775" group-title="Peliculas;Series & Shows",Universal Cinema (Oeste)
+https://dtvott-tbx.akamaized.net/dtv-live_1265-universalcineoeste/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000267" tvg-name="Universal Comedy" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMjY3X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797090792441" group-title="Peliculas;Series & Shows",Universal Comedy
+https://dtvott-tbx.akamaized.net/dtv-live_1252-universalcomedy/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000269" tvg-name="Universal Crime (Este)" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMjY5X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797059588189" group-title="Series & Shows;Peliculas",Universal Crime (Este)
+https://dtvott-tbx.akamaized.net/dtv-live_1254-universalcrimeeste/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000271" tvg-name="Universal Premiere (Este)" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMjcxX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797059593600" group-title="Series & Shows;Peliculas",Universal Premiere (Este)
+https://dtvott-tbx.akamaized.net/dtv-live_1256-universalpremeste/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000273" tvg-name="Universal Premiere (Oeste)" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMjczX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797059593601" group-title="Peliculas;Series & Shows",Universal Premiere (Oeste)
+https://dtvott-tbx.akamaized.net/dtv-live_1258-universalpremoeste/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000270" tvg-name="Universal Reality" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMjcwX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797059590741" group-title="Peliculas;Series & Shows",Universal Reality
+https://dtvott-tbx.akamaized.net/dtv-live_1255-universalreality/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000263" tvg-name="USA Network" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMjYzX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797059577581" group-title="Series & Shows;Peliculas",USA Network
+https://dtvott-tbx.akamaized.net/dtv-live_1211-usa/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000030" tvg-name="Volver" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMDMwX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797100395162" group-title="Series & Shows;Locales & Noticias",Volver
+https://dtvott-tbx.akamaized.net/dtv-live_1244-volver/HLS/variant.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000000026" tvg-name="Warner Channel" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x317/Y2gwMTAwMDAwMDAwMDI2X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x317.png?timestamp=1797101300404" group-title="Series & Shows",Warner Channel
+https://1248-aws.akamaized.net/1248_WARNER_CHANNEL_HLS/master.m3u8?da=0&country=AR&accountType=OTT
+#EXTINF:-1 tvg-id="CH0100000001104" tvg-name="ZenLIFE" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAxMTA0X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1797059629156" group-title="Series & Shows",ZenLIFE
+https://lotus.stingray.com/ads/zenlife-zen001-montreal/directv/master.m3u8?width=1920&height=1080&contentUrl=https%3A%2F%2Fwww.directvgo.com%2Fhome%2Flive%2F&domain=directvgo.com&appDomain=directvgo.com&gdpr=0&coppa=0&minAdDurationSec=5&maxAdDurationSec=20&placement=1&skip=0&autoplay=1&mute=0&language=es&channelName=ZenLIFE&channelGenre=Health%20%26%20Fitness&iabCategory=IAB7?da=0&country=AR&accountType=OTT
