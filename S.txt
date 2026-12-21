@@ -420,7 +420,7 @@ https://joy.nx-pc.edge-apps.net/hls/5o27b-5alop-lcagn-834c8.m3u8
 #KODIPROP:inputstream.adaptive.stream_headers=referer=https://webclient.ctcplus.com.ar/
 #KODIPROP:inputstream.adaptive.stream_headers=origin=https://player.sensa.com.ar
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/95.0.4606.129 Safari/537.36 HxxTV/2.5 (DSG;LG/ESTCV)
-http://jr-flix.alwaysdata.net/streams/rqtvpro.php?p=NTMxIExBVDogVW5pdmVyc2FsIFByZW1pZXJlIC8gVW5pdmVyc2FsIFByZW1pZXJl&t=p&f=.m3u8
+http://38.56.111.14:8000/play/a049/index.m3u8
 
 #EXTINF:-1  ch-number="346" tvg-id="Universal Crime.uy" tvg-logo="https://github.com/masterentertainment/listas/blob/main/logos/UNICR.png?raw=true" group-title="UNIVERSAL+", Universal Crime
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -428,7 +428,7 @@ http://jr-flix.alwaysdata.net/streams/rqtvpro.php?p=NTMxIExBVDogVW5pdmVyc2FsIFBy
 #KODIPROP:inputstream.adaptive.stream_headers=referer=https://webclient.ctcplus.com.ar/
 #KODIPROP:inputstream.adaptive.stream_headers=origin=https://player.sensa.com.ar
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/95.0.4606.129 Safari/537.36 HxxTV/2.5 (DSG;LG/ESTCV)
-http://jr-flix.alwaysdata.net/streams/rqtvpro.php?p=NTMwIExBVDogVW5pdmVyc2FsIENyaW1lIC8gVW5pdmVyc2FsIENyaW1l&t=p&f=.m3u8
+http://38.56.111.14:8000/play/a048/index.m3u8
 
 #EXTINF:-1  ch-number="345" tvg-id="Universal Comedy.uy" tvg-logo="https://github.com/masterentertainment/listas/blob/main/logos/UNICO.png?raw=true" group-title="UNIVERSAL+", Universal Comedy
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -436,7 +436,7 @@ http://jr-flix.alwaysdata.net/streams/rqtvpro.php?p=NTMwIExBVDogVW5pdmVyc2FsIENy
 #KODIPROP:inputstream.adaptive.stream_headers=referer=https://webclient.ctcplus.com.ar/
 #KODIPROP:inputstream.adaptive.stream_headers=origin=https://player.sensa.com.ar
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/95.0.4606.129 Safari/537.36 HxxTV/2.5 (DSG;LG/ESTCV)
-http://jr-flix.alwaysdata.net/streams/rqtvpro.php?p=NTI5IExBVDogVW5pdmVyc2FsIENvbWVkeSAvIFVuaXZlcnNhbCBDb21lZHk=&t=p&f=.m3u8
+http://38.56.111.14:8000/play/a047/index.m3u8
 
 #EXTINF:-1  ch-number="344" tvg-id="Universal Cinema.uy" tvg-logo="https://github.com/masterentertainment/listas/blob/main/logos/UNICI.png?raw=true" group-title="UNIVERSAL+", Universal Cinema
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -444,7 +444,7 @@ http://jr-flix.alwaysdata.net/streams/rqtvpro.php?p=NTI5IExBVDogVW5pdmVyc2FsIENv
 #KODIPROP:inputstream.adaptive.stream_headers=referer=https://webclient.ctcplus.com.ar/
 #KODIPROP:inputstream.adaptive.stream_headers=origin=https://player.sensa.com.ar
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/95.0.4606.129 Safari/537.36 HxxTV/2.5 (DSG;LG/ESTCV)
-http://jr-flix.alwaysdata.net/streams/rqtvpro.php?p=NTI4IExBVDogVW5pdmVyc2FsIENpbmVtYSAvIFVuaXZlcnNhbCBDaW5lbWE=&t=p&f=.m3u8
+http://38.56.111.14:8000/play/a046/index.m3u8
 
 #EXTINF:-1 tvg-id="StarChannel.ar" tvg-logo="https://cdn.bo.flow.com.ar/images/content/60/40/pp9P0CQ3Tr3saLnk1K2AgQ?tags=CH_LOGO" group-title="CINE Y SERIES", STAR CHANNEL
 https://joy.nx-pc.edge-apps.net/hls/4o7n1-6ig88-demj0-46pkf.m3u8
