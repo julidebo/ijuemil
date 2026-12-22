@@ -134,7 +134,7 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nzl2d4ffbw/
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hoo4ddqavw/out/v1/dadfb43b8a714e4f9288026b5c3351a0/cenc.mpd|User-Agent=AivAndroidPlayer/1.0 (AndroidDevice)&Referer=https://www.primevideo.com/
 
 #EXTINF:-1 tvg-id="1148" tvg-logo="http://i.tvcluboficial.com/dazn.png" group-title="Deportes",DAZN F1 HD
-http://179.0.104.255:8010/play/a04z/index.m3u8
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_f1_fhd/index.m3u8
 
 
 #EXTINF:0 tvg-id="DeporTV.ar" tvg-name="DEPORTV" CUID="31" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1749237097/ktodxvqmqpbo1lhl452v.png" group-title="Argentina TV",DEPORTV
@@ -619,8 +619,6 @@ https://nortel.cdn.rcs.net.ar/mnp/eent/output.mpd
 #EXTINF:0 tvg-id="SUN CHANNEL.ar" tvg-name="SUN CHANNEL" CUID="89" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1750353395/zjn2noajhrjd7ggxv31l.webp" group-title="Argentina TV",SUN CHANNEL
 https://joy.nx-pc.edge-apps.net/hls/7oj3g-cdej2-kl131-b7hd8.m3u8
 
-#EXTINF:-1 tvg-id="CHAPULIN COLORADO" tvg-logo="",CHAPULIN COLORADO
-http://m3u.tvcluboficial.com/free/ReachBot/Kip/152.m3u8
 
 #EXTINF:-1 tvg-id="CHAPULIN COLORADO 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/El_Chapul%C3%ADn_Colorado_logo.svg/500px-El_Chapul%C3%ADn_Colorado_logo.svg.png",CHAPULIN COLORADO 2
 http://starlatino.tv:8880/live/Sergioiptv2026/PWayqvCEJaj8/526504.ts
